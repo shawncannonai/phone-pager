@@ -1,0 +1,5 @@
+{
+  "state": "state/pager.json",
+  "default_chat": "12345",
+  "allowed_chat_ids": ["12345"]
+}
